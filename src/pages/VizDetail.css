@@ -1,0 +1,137 @@
+.viz-detail {
+  padding-top: var(--nav-h);
+}
+
+.viz-detail__hero {
+  position: relative;
+  height: calc(100vh - var(--nav-h));
+  height: calc(100dvh - var(--nav-h));
+  min-height: 460px;
+  overflow: hidden;
+  background: #111;
+  color: #fff;
+}
+
+.viz-detail__hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.viz-detail__hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 45%);
+  pointer-events: none;
+}
+
+.viz-detail__hero-caption {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.viz-detail__back {
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin-bottom: 0.4rem;
+}
+
+.viz-detail__back:hover {
+  opacity: 1;
+}
+
+.viz-detail__hero-caption h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2vw, 1.8rem);
+  font-weight: 400;
+}
+
+.viz-detail__hero-caption span {
+  font-size: 0.66rem;
+  letter-spacing: 0.2em;
+  opacity: 0.8;
+}
+
+.viz-detail__gallery {
+  padding-top: var(--section-pad);
+}
+
+.viz-detail__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.viz-detail__tile {
+  display: block;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: #ddd;
+  cursor: zoom-in;
+}
+
+.viz-detail__tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.viz-detail__tile:hover img {
+  transform: scale(1.04);
+}
+
+.viz-detail__video {
+  padding: var(--section-pad) 0;
+}
+
+.viz-detail__video-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-right: var(--gutter);
+  margin-bottom: 1.5rem;
+}
+
+.viz-detail__video-head .section-title {
+  margin-bottom: 0;
+}
+
+.viz-detail__yt-link {
+  font-size: 0.64rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 0.2rem;
+}
+
+.viz-detail__yt-link:hover {
+  opacity: 0.6;
+}
+
+.viz-detail__player {
+  margin: 0 var(--gutter);
+  aspect-ratio: 16 / 9;
+  background: #111;
+}
+
+.viz-detail__player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 860px) {
+  .viz-detail__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
